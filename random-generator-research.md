@@ -7,7 +7,7 @@ The value of the offset is 0.13%. The new generator with lesser offset is needed
 The proposed method is to take an imaginary part of the inverse Fourier transform of quasi-normally distributed spectrum.
 ![](https://sun9-69.userapi.com/c855624/v855624948/20acbc/iJ8jACrMbgQ.jpg)
 
-The calculations show us that the offset is of a magnitude 10^-16%
+The calculations show us that the offset is of a magnitude 10^-16%. The offset is negligible, so we assume that this distribution is normal enough for the calculations. 
 ```
 noiserandn = randn(1,300000);
 sigmarandn = std(noiserandn);
